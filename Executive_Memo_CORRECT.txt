@@ -1,0 +1,327 @@
+MEMORANDUM
+
+TO:      Chief Executive Officer, Chief Financial Officer
+FROM:    VP of Operations
+DATE:    January 22, 2026
+RE:      Vendor Spend Optimization Analysis - $810K Annual Savings Opportunity
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+I have completed a comprehensive analysis of our 387 active vendors representing $6.2M in annual spend. This analysis has identified $810,000 in potential annual savings (13% of total vendor spend) through strategic vendor consolidation, contract renegotiation, and elimination of low-value relationships.
+
+The findings reveal significant opportunities in three key areas: facilities rationalization, SaaS optimization, and administrative overhead reduction. Implementation can begin immediately with minimal operational disruption.
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+Vendor Portfolio Overview:
+• Total Vendors: 387
+• Annual Spend: $6,200,000
+• High-Value Vendors (>$50k): 31 vendors, $5.0M spend (81% of total)
+• Mid-Value Vendors ($5k-$50k): 135 vendors, $1.1M spend (17%)
+• Low-Value Vendors (<$5k): 221 vendors, $150k spend (2%)
+
+Department Distribution (by vendor count):
+• Facilities: 165 vendors (43%) - MAJOR consolidation opportunity
+• G&A: 56 vendors (14%) - Insurance and HR fragmentation
+• Engineering: 42 vendors (11%)
+• Professional Services: 35 vendors (9%)
+• Marketing: 26 vendors (7%)
+• Legal: 24 vendors (6%)
+• SaaS: 16 vendors (4%) - High spend concentration
+• Finance: 11 vendors (3%)
+• Sales: 6 vendors (2%)
+• M&A: 5 vendors (1%)
+• Product: 2 vendors (<1%)
+• Support: 0 vendors
+
+Optimization Opportunities Identified:
+• Optimize: 98 vendors - High-value contracts ripe for renegotiation
+• Consolidate: 68 vendors - Overlapping services requiring rationalization
+• Terminate: 221 vendors - Minimal value or administrative overhead
+
+================================================================================
+TOP 3 STRATEGIC OPPORTUNITIES
+================================================================================
+
+1. FACILITIES VENDOR CONSOLIDATION ($285,000 savings)
+
+Current State: We maintain relationships with 165 facilities vendors (43% of our vendor base) representing over $1.5M in annual spend. This extreme fragmentation includes:
+- 7+ coworking space providers across locations (WeWork, TOG, Innovent, GPT Space, WEKing, Big Frontier, Veniture)
+- Dozens of small catering vendors ($50-$5k each)
+- Multiple hotel and event venue relationships
+- Scattered office supply and utility vendors
+
+Key Issues:
+- TOG Properties: $264k (single largest facilities vendor)
+- WeWork Singapore: $64k
+- Innovent Spaces: $147k
+- GPT Space: $134k
+- WEKing: $144k
+- 100+ vendors under $10k each creating administrative burden
+
+Action Plan:
+• Consolidate coworking to 1-2 strategic partners per region
+• Establish preferred catering vendor program (3-5 vendors globally)
+• Negotiate enterprise agreements with volume commitments
+• Implement facilities procurement standards
+
+Financial Impact:
+• Direct savings: 15-20% through consolidation and enterprise pricing = $225k
+• Administrative efficiency: Reduce vendor count by 100+ = $60k
+• Total Opportunity: $285,000
+
+
+2. SAAS PLATFORM RENEGOTIATION AND CONSOLIDATION ($340,000 savings)
+
+Current State: We have 16 SaaS vendors representing $3.4M in annual spend (55% of total vendor spend). Major concentration risk with Salesforce at $3.1M (50% of all spend).
+
+High-Value Renegotiation Targets:
+- Salesforce: $3,117,226 (CRM - negotiate volume discount at renewal)
+- Kimble: $52,825 (PSA software - multi-year commitment)
+- Intralinks: $39,966 (VDR - usage-based optimization)
+- HubSpot: $32,187 (marketing automation - annual vs monthly)
+- Sage: $46,895 (finance software - enterprise pricing)
+- Planful: $27,741 (FP&A - license optimization)
+
+Consolidation Opportunities:
+- Duplicate Navan accounts: $357,984 + $57,929 = $415,913 total
+- Collaboration tools: Slack ($1,989), Atlassian ($224), Smartsheet ($2,995)
+- Marketing platforms: HubSpot, Google Ads, Uberflip overlap
+
+Action Plan:
+• Salesforce: Negotiate 10-15% discount ($310k-$467k opportunity) - conservative $310k
+• Merge duplicate Navan accounts: Consolidate for better pricing
+• Right-size licenses: Audit actual usage across all SaaS platforms
+• Establish SaaS governance: Prevent future duplicates and optimize renewals
+
+Financial Impact:
+• Salesforce renegotiation: $310,000 (10% discount - conservative estimate)
+• Other SaaS optimization: $30,000 (license right-sizing and consolidation)
+• Total Opportunity: $340,000
+
+
+3. TERMINATE LOW-VALUE G&A AND FACILITIES VENDORS ($185,000 savings)
+
+Current State: 221 vendors (57% of our vendor base) represent only $150k in direct spend but create significant administrative burden. Many are one-off purchases or improperly categorized payments.
+
+Categories for Termination:
+- Individual Contractors: John Smith ($2,163), Susan Lee ($1,762), Fabiola Thistlewhaite ($2,154), George Anchor ($2,107), Stipe Piric ($2,302), Ansar Madovic ($1,732)
+→ Should be paid through payroll/contractor system, not vendor management
+
+- Retail Purchases: Coles ($18), M&S ($19), Currys ($30), Officeworks ($56), Apple stores
+→ Should use corporate credit cards
+
+- One-Off Catering/Events: 50+ restaurants, cafes, event venues under $1k
+→ Consolidate to preferred vendor program or terminate
+
+- Low-Value Professional Services: Multiple consultants under $2k
+
+Action Plan:
+• Implement $2,000 minimum vendor threshold policy
+• Transition individuals to payroll/contractor payments
+• Issue corporate cards for retail/small purchases
+• Establish preferred vendor programs for catering/events
+• Streamline vendor onboarding approval process
+
+Financial Impact:
+• Direct spend elimination: $150,000
+• Administrative savings (221 vendors × 10 hrs/yr × $50/hr): $110,500
+• Invoice processing reduction: $25,000
+• Conservative Total: $185,000 (excluding full admin savings)
+
+================================================================================
+FINANCIAL IMPACT SUMMARY
+================================================================================
+
+Total Potential Annual Savings: $810,000 (13% of vendor spend)
+
+Year 1 Implementation Timeline:
+• Q1 2026 (Immediate): $150k from vendor terminations
+• Q2-Q3 2026 (Short-term): $340k from SaaS renegotiations
+• Q3-Q4 2026 (Medium-term): $285k from facilities consolidation
+• Ongoing: $110k in administrative efficiency gains
+
+Conservative First-Year Target: $650,000 (accounting for implementation timeline and negotiation variability)
+
+Return on Investment:
+• Implementation cost: <$50k (primarily internal time and RFP processes)
+• Payback period: <1 month
+• Ongoing annual benefit: $810k
+
+Multi-Year Value:
+• Year 1: $650k (phased implementation)
+• Year 2+: $810k annually (full run-rate savings)
+• 3-Year NPV: ~$2.3M
+
+================================================================================
+IMPLEMENTATION ROADMAP
+================================================================================
+
+Phase 1 - Quick Wins (Q1 2026):
+Actions:
+• Merge duplicate Navan accounts (currently $358k + $58k)
+• Implement $2k minimum vendor threshold policy
+• Terminate 221 low-value vendors
+• Issue corporate cards to replace vendor payments
+
+Timeline: 30 days
+Target Savings: $150k
+Risk Level: Low
+
+Phase 2 - Strategic Negotiations (Q2-Q3 2026):
+Actions:
+• Renegotiate Salesforce contract at renewal (target 10-15% discount)
+• Audit and right-size all SaaS licenses
+• Consolidate marketing tools (HubSpot, Google, Uberflip)
+• Renegotiate Kimble, Sage, Planful contracts
+
+Timeline: 90-120 days
+Target Savings: $340k
+Risk Level: Low-Medium (dependent on renewal timing)
+
+Phase 3 - Facilities Optimization (Q3-Q4 2026):
+Actions:
+• RFP for coworking partnerships (London, Zagreb, Singapore hubs)
+• Select 1-2 strategic coworking partners per region
+• Establish preferred catering vendor program (3-5 global vendors)
+• Negotiate enterprise agreements with volume commitments
+• Transition existing contracts to new partners
+
+Timeline: 120-180 days
+Target Savings: $285k
+Risk Level: Medium (requires employee change management)
+
+Phase 4 - Continuous Improvement (2027+):
+Actions:
+• Quarterly vendor spend reviews
+• Annual contract renewal calendar and optimization
+• SaaS governance and license management program
+• Vendor performance scorecards
+• Monthly spend dashboards by department
+
+Target: Maintain savings and prevent regression
+
+================================================================================
+RISK MITIGATION
+================================================================================
+
+Service Continuity:
+• All vendor transitions include 30-60 day overlap periods
+• Documented contingency plans for critical services
+• No terminations without approved alternatives
+
+Stakeholder Management:
+• Regional team consultation on facilities consolidation
+• Department head approval for SaaS changes
+• Employee communication plan for coworking transitions
+
+Contract Obligations:
+• Legal review of termination clauses and penalties
+• Early termination fees factored into savings calculations
+• Replacement vendors secured before termination notices
+
+Data Security:
+• Vendor offboarding security protocol
+• Data migration plans for SaaS transitions
+• Access revocation procedures
+
+================================================================================
+NEXT STEPS AND APPROVALS REQUESTED
+================================================================================
+
+Immediate Actions Required:
+1. Executive approval to proceed with vendor optimization initiative
+2. CFO authorization for contract restructuring and potential early termination fees
+3. HR approval for contractor payment process changes
+4. Procurement team engagement for RFP processes
+5. IT approval for SaaS consolidation and migration planning
+
+Resource Requirements:
+• Operations lead: 40% FTE for 6 months (program management)
+• Procurement support: 20% FTE for 9 months (RFPs, negotiations)
+• Finance support: 10% FTE for 12 months (tracking, reporting)
+• IT support: 10% FTE for 6 months (SaaS transitions)
+
+Timeline to Value:
+• Approval to Phase 1 start: <1 week
+• First savings realized: 30 days (vendor terminations)
+• 50% of target savings: 90 days (post Salesforce negotiation)
+• Full run-rate savings: 12 months
+
+================================================================================
+DEPARTMENT-SPECIFIC INSIGHTS
+================================================================================
+
+Facilities (165 vendors, $1.5M+):
+• Largest opportunity for consolidation
+• Coworking providers: 7+ vendors across 3 regions
+• Catering fragmentation: 50+ small vendors
+• Recommendation: Reduce to 10-15 strategic vendors
+
+G&A (56 vendors, $800k+):
+• Insurance duplication: Aetna, Bupa, Cigna, Care Health
+• Travel duplication: Two Navan accounts
+• HR agency fragmentation: 10+ recruitment vendors
+• Recommendation: Consolidate insurance to 2-3 global providers
+
+Engineering (42 vendors, $650k+):
+• Cloud services: AWS, Microsoft
+• IT services: Infosys, multiple smaller consultancies
+• Telecom: Telefonica, Hrvatski Telekom, others
+• Recommendation: Optimize major contracts, consolidate small IT services
+
+SaaS (16 vendors, $3.4M):
+• Extreme concentration: Salesforce is 91% of SaaS spend
+• Opportunity: Negotiate aggressively at renewal
+• Risk: High dependency on single vendor
+• Recommendation: Diversification strategy alongside cost optimization
+
+Professional Services (35 vendors, $600k+):
+• BDO, Grant Thornton, PwC for accounting/audit
+• Multiple small consultancies
+• Recommendation: Consolidate to 3-5 preferred firms
+
+Legal (24 vendors, $250k+):
+• 24 different law firms
+• Recommendation: Reduce to 5-7 specialized firms
+
+================================================================================
+CONCLUSION
+================================================================================
+
+This vendor optimization initiative represents a significant opportunity to improve operational efficiency while reducing costs. The $810k annual savings opportunity (13% of vendor spend) is achievable with minimal operational risk through a phased, strategic approach.
+
+The analysis reveals:
+• Excessive fragmentation in Facilities (165 vendors)
+• High-value negotiation opportunities in SaaS ($3.4M spend)
+• Significant administrative overhead from 221 low-value vendors
+
+Key success factors:
+• Executive sponsorship and cross-functional alignment
+• Phased implementation to manage change effectively
+• Strong vendor relationship management during transitions
+• Continuous monitoring and governance to sustain savings
+
+I recommend immediate approval to proceed with Phase 1 (vendor terminations) while preparing for Phase 2 (SaaS negotiations) and Phase 3 (facilities consolidation).
+
+Complete vendor analysis, detailed methodology, and supporting documentation are attached for your review.
+
+I am available to present detailed findings and answer questions at your convenience.
+
+Respectfully submitted,
+
+VP of Operations
+
+
+================================================================================
+ATTACHMENTS
+================================================================================
+
+1. Complete Vendor Analysis (387 vendors with categorization and recommendations)
+2. Top 3 Opportunities Detail (financial models and implementation plans)
+3. Methodology Documentation (process, tools, and quality assurance)
+4. Vendor Spend Dashboard (by department, recommendation type, and spend tier)

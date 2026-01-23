@@ -1,0 +1,336 @@
+================================================================================
+IMPORT INSTRUCTIONS FOR GOOGLE SHEETS
+================================================================================
+
+Date: January 22, 2026
+Status: ✓ CORRECTED - All files use proper department categories
+Files Ready: 3 files to import
+
+IMPORTANT: Previous files had INCORRECT department categories.
+Use ONLY the files with "_CORRECT" suffix or "FINAL" in the name.
+
+================================================================================
+FILES TO IMPORT (CORRECT VERSIONS)
+================================================================================
+
+1. ✓ Vendor_Analysis_CORRECT.csv (35KB)
+   → Import to "Vendor Analysis Assessment" tab
+   → Contains all 387 vendors with CORRECT departments
+
+2. ✓ Top_3_Opportunities_CORRECT.csv (1.4KB)
+   → Import to "Top 3 Opportunities" tab
+   → Contains 3 strategic opportunities with correct analysis
+
+3. ✓ Executive_Memo_CORRECT.txt (13KB)
+   → Copy/paste to "Recommendations" tab
+   → Professional memo for CEO/CFO
+
+4. ✓ Claude Methodology - 2026-01-22 FINAL.txt (20KB)
+   → Keep for your records
+   → Documents entire process including correction
+
+FILES TO IGNORE (INCORRECT - DO NOT USE):
+❌ Vendor_Analysis_Complete.csv (wrong departments)
+❌ Top_3_Opportunities.csv (wrong departments)
+❌ Executive_Memo.txt (wrong departments)
+❌ Claude Methodology - 2026-01-22.txt (superseded by FINAL version)
+
+================================================================================
+STEP-BY-STEP IMPORT PROCESS
+================================================================================
+
+STEP 1: Import Vendor Analysis
+-------------------------------
+1. Open your Google Sheets:
+   https://docs.google.com/spreadsheets/d/1SQounNttfOm0qFavdrWlMKlL0n-YAiZs8413oclGPvw/edit
+
+2. Go to the "Vendor Analysis Assessment" tab
+
+3. Click: File → Import → Upload
+
+4. Select file: "Vendor_Analysis_CORRECT.csv"
+
+5. Import settings:
+   - Import location: "Replace data starting at selected cell"
+   - Separator type: "Detect automatically" or "Comma"
+   - Click cell A1 in your sheet
+   - Click "Import data"
+
+6. VERIFY:
+   ✓ All 387 rows imported (plus header row = 388 total)
+   ✓ Column B (Department) shows ONLY these values:
+     • Engineering
+     • Facilities
+     • G&A
+     • Legal
+     • M&A
+     • Marketing
+     • SaaS
+     • Product
+     • Professional Services
+     • Sales
+     • Support
+     • Finance
+   ✓ Column D (Description) filled for all vendors
+   ✓ Column E (Recommendation) shows Terminate/Consolidate/Optimize
+
+7. If you see any other department names, the import failed - try again!
+
+STEP 2: Import Top 3 Opportunities
+-----------------------------------
+1. Go to the "Top 3 Opportunities" tab
+
+2. Click: File → Import → Upload
+
+3. Select file: "Top_3_Opportunities_CORRECT.csv"
+
+4. Import settings:
+   - Import location: "Replace data starting at selected cell"
+   - Click cell A1 (or B1 if you want to preserve column A numbering)
+   - Click "Import data"
+
+5. VERIFY:
+   ✓ 3 opportunities listed
+   ✓ Column B: Clear summary titles
+   ✓ Column C: Detailed explanations
+   ✓ Column D: Estimated savings ($285,000, $340,000, $185,000)
+
+STEP 3: Copy Executive Memo
+----------------------------
+1. Open file: "Executive_Memo_CORRECT.txt"
+
+2. Select all text (Ctrl+A or Cmd+A)
+
+3. Copy (Ctrl+C or Cmd+C)
+
+4. Go to "Recommendations" tab in Google Sheets
+
+5. Click cell A1
+
+6. Paste (Ctrl+V or Cmd+V)
+
+7. Adjust column width for readability:
+   - Select column A
+   - Double-click the column border to auto-fit
+   - Or manually drag to desired width
+
+8. VERIFY:
+   ✓ Memo is readable
+   ✓ All sections present (Executive Summary, Key Findings, etc.)
+   ✓ Numbers match: $810k total savings, 387 vendors
+
+ALTERNATIVE METHOD: Copy/Paste from CSV
+----------------------------------------
+If File → Import doesn't work:
+
+1. Open "Vendor_Analysis_CORRECT.csv" in Excel or text editor
+
+2. Select all data (Ctrl+A)
+
+3. Copy (Ctrl+C)
+
+4. In Google Sheets, click cell A1 of target tab
+
+5. Paste (Ctrl+V)
+
+6. Data should populate correctly
+
+Repeat for Top_3_Opportunities_CORRECT.csv
+
+================================================================================
+VERIFICATION CHECKLIST
+================================================================================
+
+After import, verify these key metrics:
+
+Vendor Analysis Assessment Tab:
+[ ] Total vendors: 387 (plus 1 header row = 388 rows)
+[ ] Facilities vendors: 165 (largest category)
+[ ] SaaS vendors: 16 (highest spend category)
+[ ] G&A vendors: 56
+[ ] All departments match approved list (no "IT/Software", "HR/Recruiting", etc.)
+[ ] Salesforce is categorized as "SaaS" (not "IT/Software")
+[ ] Navan is categorized as "G&A" (not "Travel")
+[ ] TOG Properties is "Facilities" (not "Office/Facilities")
+
+Top 3 Opportunities Tab:
+[ ] #1: Facilities Vendor Consolidation - $285,000
+[ ] #2: SaaS Platform Renegotiation - $340,000
+[ ] #3: Terminate Low-Value Vendors - $185,000
+[ ] Total: $810,000
+
+Recommendations Tab:
+[ ] Executive memo displays properly
+[ ] Shows 387 vendors analyzed
+[ ] Shows $810k savings opportunity
+[ ] Department breakdown shows Facilities as largest (165 vendors)
+
+================================================================================
+DEPARTMENT VALIDATION
+================================================================================
+
+CORRECT departments in your data should be:
+✓ Engineering (42 vendors)
+✓ Facilities (165 vendors) ← Largest category
+✓ G&A (56 vendors)
+✓ Legal (24 vendors)
+✓ M&A (5 vendors)
+✓ Marketing (26 vendors)
+✓ SaaS (16 vendors) ← Highest spend
+✓ Product (2 vendors)
+✓ Professional Services (35 vendors)
+✓ Sales (6 vendors)
+✓ Support (0 vendors)
+✓ Finance (11 vendors)
+
+INCORRECT departments (from first attempt - should NOT appear):
+❌ IT/Software
+❌ HR/Recruiting
+❌ Finance/Accounting
+❌ Office/Facilities
+❌ Infrastructure/Cloud
+❌ Data/Analytics
+❌ Communications
+❌ Travel
+❌ R&D
+❌ Security
+❌ Customer Support
+❌ Operations
+❌ Other
+
+If you see ANY of the incorrect departments, you imported the wrong file!
+
+================================================================================
+KEY FINDINGS TO EXPECT
+================================================================================
+
+After importing, you should see:
+
+1. SALESFORCE ($3.1M):
+   - Department: SaaS
+   - Description: CRM and business software platform
+   - Recommendation: Optimize
+   - Note: This is 50% of your total vendor spend!
+
+2. TOG PROPERTIES ($264K):
+   - Department: Facilities
+   - Description: Office space and coworking provider
+   - Recommendation: Optimize
+
+3. NAVAN (appears TWICE):
+   - Entry 1: $357,984 - Department: G&A, Recommendation: Optimize
+   - Entry 2: $57,929 - Department: G&A, Recommendation: Consolidate
+   - Note: These should be merged!
+
+4. FACILITIES CATEGORY:
+   - 165 vendors total (43% of all vendors)
+   - Includes: WeWork, Innovent, GPT Space, WEKing, etc.
+   - Major consolidation opportunity
+
+5. LOW-VALUE VENDORS:
+   - 221 vendors under $2k
+   - Examples: John Smith, Susan Lee, Coles ($18), M&S ($19)
+   - Recommendation: Terminate
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: Import shows "Error" or doesn't populate data
+Solution:
+- Check file encoding (should be UTF-8)
+- Try copy/paste method instead
+- Ensure commas in vendor names don't break formatting
+
+Problem: Departments don't match dropdown list
+Solution:
+- You imported the WRONG file
+- Delete imported data
+- Import "Vendor_Analysis_CORRECT.csv" instead
+
+Problem: Missing vendors or incomplete data
+Solution:
+- Check that all 388 rows imported (387 vendors + 1 header)
+- Verify file wasn't truncated during import
+- Re-import from original CORRECT CSV
+
+Problem: Formatting looks messy
+Solution:
+- Adjust column widths
+- Use "Format → Wrap text" for long descriptions
+- Apply consistent formatting across rows
+
+================================================================================
+POST-IMPORT ACTIONS
+================================================================================
+
+After successful import:
+
+1. REVIEW (5-10 minutes):
+   - Spot-check vendor categorizations for accuracy
+   - Verify department assignments make sense
+   - Check that spend amounts match source data
+
+2. SHARE (Immediate):
+   - Share Google Sheets link with CEO/CFO
+   - Direct them to "Recommendations" tab first
+   - Provide context: "$810k savings opportunity identified"
+
+3. PREPARE FOR PRESENTATION:
+   - Review Top 3 Opportunities in detail
+   - Be ready to explain department categorization logic
+   - Have methodology document ready for questions
+
+4. NEXT STEPS:
+   - Schedule executive presentation
+   - Get approval for Phase 1 (vendor terminations)
+   - Begin implementation planning
+
+================================================================================
+SUCCESS CONFIRMATION
+================================================================================
+
+You'll know the import was successful when:
+
+✓ Google Sheets shows "Vendor Analysis Assessment" tab with 387 vendors
+✓ All departments are from the approved list (no "IT/Software", etc.)
+✓ "Top 3 Opportunities" tab shows $285k, $340k, $185k opportunities
+✓ "Recommendations" tab displays full executive memo
+✓ Salesforce appears as "SaaS" department
+✓ Facilities shows 165 vendors (largest category)
+✓ Total savings opportunity: $810,000 (13% of $6.2M spend)
+
+================================================================================
+FINAL CHECKLIST
+================================================================================
+
+Before presenting to leadership:
+
+[ ] All 3 files imported successfully
+[ ] Department categories verified as correct
+[ ] Vendor count: 387 total
+[ ] Savings opportunity: $810,000 confirmed
+[ ] Top opportunity: Facilities consolidation ($285k)
+[ ] SaaS renegotiation: Salesforce focus ($340k)
+[ ] Low-value terminations: 221 vendors ($185k)
+[ ] Methodology document saved for reference
+[ ] Ready to answer questions about categorization logic
+
+================================================================================
+CONTACT FOR ISSUES
+================================================================================
+
+If you encounter any problems with the import:
+
+1. Verify you're using files with "_CORRECT" or "FINAL" in filename
+2. Check that departments match the approved 12-category list
+3. Re-read this instruction file carefully
+4. Try alternative import method (copy/paste)
+
+All files are located in: C:\Projects\trilogy\
+
+Good luck with your presentation!
+
+================================================================================
+IMPORT INSTRUCTIONS COMPLETE
+================================================================================

@@ -51,7 +51,7 @@ class VendorAnalysisApp:
         self.analysis_summary = {}
         self.executive_memo = ""
 
-        print("✓ Application initialized successfully\n")
+        print("[OK] Application initialized successfully\n")
 
     def run_full_analysis(self):
         """Execute the complete vendor analysis workflow"""
@@ -83,7 +83,7 @@ class VendorAnalysisApp:
         # Step 1.1: Retrieve vendor data
         self.methodology_writer.log_step("Retrieving vendor data from Google Sheets")
         self.vendors = self.sheets_client.get_all_vendors()
-        print(f"✓ Retrieved {len(self.vendors)} vendors from spreadsheet")
+        print(f"[OK] Retrieved {len(self.vendors)} vendors from spreadsheet")
 
         if not self.vendors:
             print("ERROR: No vendors found in spreadsheet")
@@ -100,7 +100,7 @@ class VendorAnalysisApp:
             batch_size=20
         )
 
-        print(f"✓ Analysis complete for {len(self.analyzed_vendors)} vendors")
+        print(f"[OK] Analysis complete for {len(self.analyzed_vendors)} vendors")
 
         # Step 1.3: Write results back to Google Sheets
         self.methodology_writer.log_step(
@@ -110,7 +110,7 @@ class VendorAnalysisApp:
 
         self.sheets_client.update_vendor_analysis(self.analyzed_vendors)
 
-        print("✓ Vendor Analysis Assessment tab updated")
+        print("[OK] Vendor Analysis Assessment tab updated")
 
         # Generate summary statistics
         self.analysis_summary = self.vendor_analyzer.get_analysis_summary(
@@ -139,7 +139,7 @@ class VendorAnalysisApp:
             top_n=3
         )
 
-        print(f"✓ Identified {len(self.opportunities)} strategic opportunities")
+        print(f"[OK] Identified {len(self.opportunities)} strategic opportunities")
 
         # Display opportunities
         print("\nTop 3 Opportunities:")
@@ -156,7 +156,7 @@ class VendorAnalysisApp:
 
         self.sheets_client.write_top_opportunities(self.opportunities)
 
-        print("✓ Top 3 Opportunities tab updated")
+        print("[OK] Top 3 Opportunities tab updated")
         print()
 
     def part3_document_methodology(self):
@@ -183,7 +183,7 @@ class VendorAnalysisApp:
             output_dir
         )
 
-        print(f"✓ Methodology document created: {os.path.basename(filepath)}")
+        print(f"[OK] Methodology document created: {os.path.basename(filepath)}")
         print()
 
     def part4_create_executive_memo(self):
@@ -203,7 +203,7 @@ class VendorAnalysisApp:
             self.analyzed_vendors
         )
 
-        print("✓ Executive memo generated")
+        print("[OK] Executive memo generated")
 
         # Write to Google Sheets
         self.methodology_writer.log_step(
@@ -213,7 +213,7 @@ class VendorAnalysisApp:
 
         self.sheets_client.write_executive_memo(self.executive_memo)
 
-        print("✓ Recommendations tab updated with executive memo")
+        print("[OK] Recommendations tab updated with executive memo")
         print()
 
     def print_final_summary(self):
@@ -239,10 +239,10 @@ class VendorAnalysisApp:
         print()
 
         print("Deliverables:")
-        print("  ✓ Vendor Analysis Assessment tab (updated)")
-        print("  ✓ Top 3 Opportunities tab (updated)")
-        print("  ✓ Recommendations tab (executive memo)")
-        print("  ✓ Methodology documentation (local file)")
+        print("  [OK] Vendor Analysis Assessment tab (updated)")
+        print("  [OK] Top 3 Opportunities tab (updated)")
+        print("  [OK] Recommendations tab (executive memo)")
+        print("  [OK] Methodology documentation (local file)")
         print()
 
         print("Next Steps:")

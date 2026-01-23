@@ -26,25 +26,20 @@ class VendorAnalyzer:
 
         self.client = anthropic.Anthropic(api_key=self.api_key)
 
-        # Standard department categories
+        # Standard department categories (from Google Sheets dropdown)
         self.departments = [
-            "IT/Software",
-            "Marketing",
-            "Sales",
-            "HR/Recruiting",
-            "Finance/Accounting",
+            "Engineering",
+            "Facilities",
+            "G&A",
             "Legal",
-            "Operations",
-            "Customer Support",
-            "R&D",
-            "Security",
-            "Infrastructure/Cloud",
-            "Data/Analytics",
-            "Communications",
-            "Travel",
-            "Office/Facilities",
+            "M&A",
+            "Marketing",
+            "SaaS",
+            "Product",
             "Professional Services",
-            "Other"
+            "Sales",
+            "Support",
+            "Finance"
         ]
 
     def analyze_vendor_batch(self, vendors: List[Dict], batch_size: int = 20) -> List[Dict]:

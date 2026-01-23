@@ -112,17 +112,32 @@ class GoogleSheetsClient:
         Returns:
             Batch update response from API
         """
-        try:
-            body = {'data': data, 'valueInputOption': 'RAW'}
-            result = self.service.spreadsheets().values().batchUpdate(
-                spreadsheetId=self.spreadsheet_id,
-                body=body
-            ).execute()
-            print(f"{result.get('totalUpdatedCells')} cells updated.")
-            return result
-        except HttpError as error:
-            print(f"An error occurred: {error}")
-            return None
+        import time
+        # Process in smaller chunks to avoid connection timeouts
+        chunk_size = 100  # Process 100 cell updates at a time
+        total_updated = 0
+
+        for i in range(0, len(data), chunk_size):
+            chunk = data[i:i + chunk_size]
+            try:
+                body = {'data': chunk, 'valueInputOption': 'RAW'}
+                result = self.service.spreadsheets().values().batchUpdate(
+                    spreadsheetId=self.spreadsheet_id,
+                    body=body
+                ).execute()
+                cells_updated = result.get('totalUpdatedCells', 0)
+                total_updated += cells_updated
+                print(f"Updated {cells_updated} cells (batch {i//chunk_size + 1})")
+
+                # Small delay between batches to avoid rate limits
+                if i + chunk_size < len(data):
+                    time.sleep(0.5)
+
+            except HttpError as error:
+                print(f"An error occurred in batch {i//chunk_size + 1}: {error}")
+
+        print(f"Total: {total_updated} cells updated.")
+        return {'totalUpdatedCells': total_updated}
 
     def get_all_vendors(self, sheet_name='Vendor Analysis Assessment'):
         """

@@ -18,25 +18,20 @@ TOP_OPPORTUNITIES_COUNT = 3  # Number of top opportunities to identify
 # AI Model Configuration
 AI_MODEL = "claude-sonnet-4-5-20250929"  # Options: claude-sonnet-4-5-20250929, claude-opus-4-5-20251101
 
-# Department Categories
+# Department Categories (from Google Sheets dropdown)
 DEPARTMENT_CATEGORIES = [
-    "IT/Software",
-    "Marketing",
-    "Sales",
-    "HR/Recruiting",
-    "Finance/Accounting",
+    "Engineering",
+    "Facilities",
+    "G&A",
     "Legal",
-    "Operations",
-    "Customer Support",
-    "R&D",
-    "Security",
-    "Infrastructure/Cloud",
-    "Data/Analytics",
-    "Communications",
-    "Travel",
-    "Office/Facilities",
+    "M&A",
+    "Marketing",
+    "SaaS",
+    "Product",
     "Professional Services",
-    "Other"
+    "Sales",
+    "Support",
+    "Finance"
 ]
 
 # Spend Thresholds (in dollars)
