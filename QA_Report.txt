@@ -1,0 +1,30 @@
+VENDOR SPEND ANALYSIS - QA REPORT
+================================================================================
+
+ISSUE 1: ROWS WITH EMPTY FIELDS
+--------------------------------------------------------------------------------
+Row 30: SveuäIliå¡Te U Zagrebu, Studentski Centar -> Only 3 columns
+Row 93: Telefã³Nica Compras Electrã³Nicas S.L. -> Only 3 columns
+Row 109: Pinnacle Partnership Ca -> Only 3 columns
+Row 129: Oâ€™Donnell Salzano Lawyers -> Only 3 columns
+Row 147: Garaå¾A Firule D.O.O. -> Only 3 columns
+Row 176: Porezno Savjetniå¡Tvo Tuk D.O.O. -> Only 3 columns
+Row 207: Mãœller Trgovina Zagreb D.O.O. -> Only 3 columns
+Row 233: Catering Iviä‡ D.O.O. -> Only 3 columns
+Row 267: Super Odrediå¡Te D.O.O. -> Only 3 columns
+Row 300: Nastavni Zavod Za Javno Zdravstvo Dr. Andrija Å Tampar -> Only 3 columns
+Row 321: ZagrebaäKi Holding D.O.O. -> Only 3 columns
+
+Total rows with empty fields: 11
+
+ISSUE 2: KEY VENDOR CATEGORIZATIONS
+--------------------------------------------------------------------------------
+[ERROR] Salesforce Uk Ltd-Uk: Sales (expected: SaaS)
+[OK] Navan (Tripactions Inc): G&A (expected: G&A)
+[ERROR] Bdo Llp: Finance (expected: Professional Services)
+[OK] Tog Uk Properties Limited: Facilities (expected: Facilities)
+[WARN] AWS not found in sheet
+[ERROR] Kimble Applications Ltd: Professional Services (expected: SaaS)
+[OK] Hubspot Ireland Limited: Marketing (expected: Marketing)
+
+================================================================================

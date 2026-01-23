@@ -1,0 +1,79 @@
+Checking rows that should have been fixed:
+
+Row 30:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Croatian university student center services or accommodations
+  Recommendation: Consolidate
+
+Row 93:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Electronic procurement and purchasing services provider in Spain
+  Recommendation: Terminate
+
+Row 109:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: California-based partnership or professional services provider
+  Recommendation: Terminate
+
+Row 129:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Legal services firm providing professional legal counsel.
+  Recommendation: Consolidate
+
+Row 147:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Unable to determine - insufficient vendor information provided
+  Recommendation: Terminate
+
+Row 176:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Croatian tax advisory and consulting services provider
+  Recommendation: Terminate
+
+Row 207:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Croatian trading/commercial company providing goods or services
+  Recommendation: Terminate
+
+Row 233:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Catering services provider for corporate events and meetings
+  Recommendation: Terminate
+
+Row 267:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Unable to determine - insufficient vendor information provided
+  Recommendation: Terminate
+
+Row 300:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Croatian public health institute providing health services.
+  Recommendation: Terminate
+
+Row 321:
+  Columns: 5
+  Has Description (D): YES
+  Has Recommendation (E): YES
+  Description: Low-value Croatian vendor with minimal annual spend.
+  Recommendation: Terminate
+

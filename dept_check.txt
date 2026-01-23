@@ -1,0 +1,46 @@
+Department Column Check:
+
+Row 30: SveuäIliå¡Te U Zagrebu, Studentski Centar
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 93: Telefã³Nica Compras Electrã³Nicas S.L.
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 109: Pinnacle Partnership Ca
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 129: Oâ€™Donnell Salzano Lawyers
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 147: Garaå¾A Firule D.O.O.
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 176: Porezno Savjetniå¡Tvo Tuk D.O.O.
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 207: Mãœller Trgovina Zagreb D.O.O.
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 233: Catering Iviä‡ D.O.O.
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 267: Super Odrediå¡Te D.O.O.
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 300: Nastavni Zavod Za Javno Zdravstvo Dr. Andrija Å Tampar
+  Department: "(EMPTY)"
+  Is Empty: True
+
+Row 321: ZagrebaäKi Holding D.O.O.
+  Department: "(EMPTY)"
+  Is Empty: True
+
